@@ -11,7 +11,8 @@ const PROFILE = {
 
   name:       "Yiran Huang",
   initials:   "YH",                        // shown in avatar if no photo
-  photo:      "./assets/img/yiran2.jpeg",                          // e.g. "assets/img/profile.jpg"
+  photo:      "./assets/img/yiran.jpeg",                          // e.g. "assets/img/profile.jpg"
+  photoPosition: "85% 50%",                // which part of the photo stays centered in the circle
 
   title:      "Ph.D. Candidate",
   lab:        "NJIT XuLab",
@@ -89,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Avatar
   const avatarImg = document.querySelector(".avatar-img");
   if (PROFILE.photo) {
-    avatarImg.innerHTML = `<img src="${PROFILE.photo}" alt="${PROFILE.name}">`;
+    avatarImg.innerHTML = `<img src="${PROFILE.photo}" alt="${PROFILE.name}" style="object-position:${PROFILE.photoPosition || "50% 50%"}">`;
   } else {
     avatarImg.innerHTML = `<div class="avatar-placeholder"><span class="avatar-initials">${PROFILE.initials}</span></div>`;
   }
