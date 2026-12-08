@@ -28,6 +28,7 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/service.css">
+  <link rel="stylesheet" href="css/pets.css">
   <link rel="stylesheet" href="css/visitor-map.css">
 </head>
 <body>
@@ -254,6 +255,27 @@
       </div>
     </section>
 
+    <!-- ─── PETS ─── -->
+    <section id="pets">
+      <div class="section-header reveal">
+        <div class="section-label">Off Duty</div>
+        <h2 class="section-title">My Pets</h2>
+      </div>
+      <div class="pets-layout reveal">
+        <p class="pets-text"></p>
+        <div class="pets-carousel">
+          <div class="pets-frame">
+            <div class="pets-track">
+              <!-- Populated by data/pets.js -->
+            </div>
+            <button class="pets-nav pets-prev" aria-label="Previous photo">&#8249;</button>
+            <button class="pets-nav pets-next" aria-label="Next photo">&#8250;</button>
+          </div>
+          <div class="pets-dots"></div>
+        </div>
+      </div>
+    </section>
+
     <section id="visitors">
       <div class="section-header reveal">
         <div class="section-label">Global Reach</div>
@@ -284,6 +306,7 @@
   <script src="data/profile.js"></script>
   <script src="data/news.js"></script>
   <script src="data/publications.js"></script>
+  <script src="data/pets.js"></script>
 
   <!-- App logic -->
   <script src="js/canvas.js"></script>
