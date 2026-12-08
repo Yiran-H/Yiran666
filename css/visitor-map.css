@@ -10,7 +10,7 @@
   max-width: 90vw;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 212, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(var(--accent-rgb), 0.1);
   border: 1px solid var(--border);
 }
 

@@ -13,7 +13,12 @@
 
   const LINK_DIST  = 130;
   const MOUSE_DIST = 160;
-  const NODE_COLOR = "0, 212, 255";
+  let NODE_COLOR = "0, 212, 255";
+
+  function readColor() {
+    const c = getComputedStyle(document.documentElement).getPropertyValue("--accent-rgb").trim();
+    if (c) NODE_COLOR = c;
+  }
 
   function resize() {
     W = canvas.width  = window.innerWidth;
@@ -85,12 +90,14 @@
   }
 
   // Init
+  readColor();
   resize();
   initNodes();
   draw();
 
   // Events
   window.addEventListener("resize", () => { resize(); initNodes(); });
+  window.addEventListener("themechange", readColor);
   window.addEventListener("mousemove", e => { mouse.x = e.clientX; mouse.y = e.clientY; });
   window.addEventListener("mouseleave", () => { mouse.x = -9999; mouse.y = -9999; });
 })();
