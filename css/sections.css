@@ -1,5 +1,5 @@
 /* ─────────────────────────────────────────
-   sections.css — hero, news, pubs, about, cv
+   sections.css — hero, news, pubs, about
    ───────────────────────────────────────── */
 
 /* ─── HERO ─── */
@@ -380,45 +380,6 @@
   margin-top: 3px;
 }
 
-/* ─── CV ─── */
-.cv-download-card {
-  background: var(--card-grad);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 48px 56px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  transition: border-color 0.3s;
-}
-
-.cv-download-card:hover { border-color: var(--dim); }
-
-.cv-info h3 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 8px;
-}
-
-.cv-info p {
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-
-.cv-meta {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--muted);
-  margin-top: 12px;
-}
-
-.cv-icon {
-  font-size: 3.5rem;
-  opacity: 0.2;
-  flex-shrink: 0;
-}
-
 /* ─── RESPONSIVE ─── */
 @media (max-width: 900px) {
   #hero { padding: 110px 24px 60px; }
@@ -439,14 +400,6 @@
     grid-template-columns: 1fr;
     gap: 40px;
   }
-
-  .cv-download-card {
-    flex-direction: column;
-    padding: 36px 28px;
-    text-align: center;
-  }
-
-  .cv-download-card > div:last-child { display: none; }
 
   .news-item { grid-template-columns: 90px 1fr; gap: 20px; }
 }

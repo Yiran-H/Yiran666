@@ -46,7 +46,7 @@
         <li><a href="#service">Service</a></li>
         <li><a href="#teaching">Teaching</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#cv">CV</a></li>
+        <li><a href="assets/CV_Yiran%20Huang.pdf" id="nav-cv" target="_blank" rel="noopener">CV</a></li>
       </ul>
       <div class="nav-actions">
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">
@@ -172,9 +172,6 @@
             Outside of research, I enjoy traveling <img src="assets/img/us-travel.png" width="20" style="vertical-align:middle; margin-left:4px; cursor:pointer;" alt="travel map" onclick="document.getElementById('travel-modal').style.display='flex'">. 
             and playing the piano......
           </p>
-          <div id="travel-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:999; align-items:center; justify-content:center;" onclick="this.style.display='none'">
-            <img src="assets/img/us-travel.png" style="max-width:90%; max-height:90%; border-radius:8px;">
-          </div>
           <div class="edu-list" id="edu-list">
             <!-- Populated by data/profile.js -->
           </div>
@@ -235,26 +232,6 @@
       </ul>
     </section>
 
-    <!-- ─── CV ─── -->
-    <section id="cv">
-      <div class="section-header reveal">
-        <div class="section-label">Curriculum Vitae</div>
-        <h2 class="section-title">Download My CV</h2>
-      </div>
-      <div class="cv-download-card reveal">
-        <div class="cv-info">
-          <h3>Yiran Huang — CV</h3>
-          <p>Full academic curriculum vitae including publications, talks, teaching, and service.</p>
-          <div class="cv-meta">Last updated · November 2026 · PDF · 2 pages</div>
-          <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
-            <a href="assets/CV_Yiran%20Huang.pdf" class="btn btn-primary" download>Download PDF</a>
-            <a href="assets/CV_Yiran%20Huang.pdf" class="btn btn-outline" target="_blank">View Online</a>
-          </div>
-        </div>
-        <div class="cv-icon">📄</div>
-      </div>
-    </section>
-
     <!-- ─── PETS ─── -->
     <section id="pets">
       <div class="section-header reveal">
@@ -301,6 +278,12 @@
     </footer>
 
   </div><!-- /.content -->
+
+  <!-- Travel map popup (outside .content so it covers the whole viewport) -->
+  <div id="travel-modal" style="display:none; position:fixed; inset:0; background:rgba(var(--bg-rgb),0.92); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); z-index:999; align-items:center; justify-content:center;" onclick="this.style.display='none'">
+    <img src="assets/img/us-travel.png" style="max-width:90%; max-height:90%; border-radius:8px; border:1px solid var(--border);">
+  </div>
+
 
   <!-- Data files (edit these to update content) -->
   <script src="data/profile.js"></script>

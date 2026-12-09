@@ -63,9 +63,7 @@ const PROFILE = {
   ],
 
   cv: {
-    path:        "assets/CV_Yiran%20Huang.pdf",
-    updated:     "November 2026",
-    pages:       "2 pages",
+    path:        "assets/CV_Yiran%20Huang.pdf",   // opened from the CV link in the nav
   },
 
 };
@@ -141,16 +139,9 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
   `).join("");
 
-  // CV section
-  const cvInfo = document.querySelector(".cv-info");
-  if (cvInfo) {
-    cvInfo.querySelector("h3").textContent = `${PROFILE.name} — CV`;
-    cvInfo.querySelector(".cv-meta").textContent =
-      `Last updated · ${PROFILE.cv.updated} · PDF · ${PROFILE.cv.pages}`;
-    cvInfo.querySelectorAll(".btn").forEach(btn => {
-      btn.setAttribute("href", PROFILE.cv.path);
-    });
-  }
+  // CV link in the nav opens the PDF
+  const navCv = document.getElementById("nav-cv");
+  if (navCv) navCv.setAttribute("href", PROFILE.cv.path);
 
   // Footer name + email
   const footerLinks = document.querySelectorAll("footer a");
